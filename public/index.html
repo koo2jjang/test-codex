@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KO ↔ JA 번역 + 발음</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>KO ↔ JA 번역기</h1>
+      <p class="subtitle">한국어/일본어 자동 감지 + OpenAI 번역 + 브라우저 발음</p>
+
+      <label for="sourceText">텍스트 입력</label>
+      <textarea id="sourceText" rows="7" placeholder="한국어 또는 일본어를 입력하세요..."></textarea>
+
+      <div class="controls">
+        <button id="translateBtn" type="button">번역</button>
+        <label class="toggle-wrap" for="forceSwap">
+          <input id="forceSwap" type="checkbox" />
+          언어 전환(강제)
+        </label>
+      </div>
+
+      <section class="result-card">
+        <div class="result-header">
+          <h2>결과</h2>
+          <button id="speakBtn" type="button" disabled>발음</button>
+        </div>
+        <p id="metaInfo">아직 번역하지 않았습니다.</p>
+        <pre id="resultText"></pre>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
